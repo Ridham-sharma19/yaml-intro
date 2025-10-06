@@ -1,0 +1,109 @@
+chai_type: masala_chai #hello
+temperatire: time
+serving: 2
+brewing_time: 5
+
+
+chai_recipe:
+  base: black_tea
+  milk: whole_milk
+
+chai_recipe_two:
+  base: black_tea
+  milk: whole_milk
+
+
+chai_name: Masala chai
+description: "chai with cardnom, ginger"
+tagline: ' the best tea in the town'
+
+
+brewing_inst: |
+  boil water
+  add leaves
+  add milk
+
+brewing_inst_2: >
+  boil water
+  add leaves
+  add milk
+
+cups_per_day: 3
+cups_per_day_2: 0xFF22FF
+
+is_hot: true
+is_sugar: yes
+instant: off
+
+
+sweetner: null
+alternative_mil: ~
+
+
+morning_brew: 2025-01-14
+local_time: 2025-01-14 08:30:01
+
+
+spices:
+  - ginger
+  - cloves
+  - black_pepper
+
+steeping_time: [3,2,1]
+
+chai_categories:
+  - name: Traditional
+    variants:
+      - Masala chai
+      - Ginger chai
+  - name: Modern
+    variants:
+      - vanilla_chai
+      - Chocolate_chai
+
+masala_chai:
+  ingrediants:
+    tea: black_tea
+    liquid:
+      water: 100ml
+      milk: 100ml
+    spices:
+      ginger: 1_spoon
+
+
+chai_menu:
+  - name: Masala chai
+    price: 30
+
+  - name: Garam chai
+    price: 30
+
+default_chai_base: &default_base
+  tea: black_tea
+  water: 200ml
+  brewing_time: 5
+
+morining_chai:
+  <<: *default_base
+  milk: 100ml
+
+#anchor
+evening_chai:
+  <<: *default_base
+  milk: 100ml
+
+
+zip_code: !!str 12345
+count: !!int "123"
+
+#set
+unique_spices: !!set
+  ? clove
+  ? ginger
+
+
+
+
+
+
+
